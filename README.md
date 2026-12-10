@@ -8,7 +8,7 @@
 <!-- TÍTULO ANIMADO (TYPING SVG) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Dainer+Dur%C3%A1n;Data+Analyst+%7C+BI+Developer;SQL+%26+Power+BI+Specialist;Process+Automation+%26+Python+Bots" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=680&lines=Hi+%F0%9F%91%8B%2C+I'm+Dainer+Dur%C3%A1n;Business+%26+Data+Analyst;Business+Intelligence+%7C+SQL+%26+Power+BI;ETL+Automation+%26+Advanced+Analytics" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,9 +16,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dainer-duran-mejia/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://dduranmebot.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio_%26_Bot-1E3A34?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Web"/>
   </a>
   <a href="mailto:DainerAnalyst@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -34,13 +31,56 @@
 
 <img align="right" alt="Coding Animation" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="320" />
 
-- 📊 **Data & BI Specialist:** Transforming raw data into actionable business insights through interactive **Power BI** dashboards and **SQL** modeling.
-- 🤖 **Process Automation:** Building end-to-end **ETL pipelines**, web scrapers with **Selenium**, and automated notification bots using the **Telegram API**.
-- 🎓 **Education:** Currently studying **Software Development** at **ITM University** in Medellín, Colombia.
-- 🌱 **Current Focus:** Expanding my skills in **Cloud Architecture**, **Systems Design**, and **Applied AI** for data workflows.
-- 📬 **Reach out:** Available for data analytics, BI reporting, and automation projects at **DainerAnalyst@gmail.com**.
+- 📊 **Business & Data Analyst:** Transforming raw data into strategic insights for decision-making, operational optimization, and business value.
+- ⚙️ **Data Engineering & Automation:** Experienced in **Python** and **SQL** for data extraction, transformation, modeling, **ETL pipelines**, and process automation that ensure data reliability.
+- 📈 **BI & Real-Time Reporting:** Designing executive **Power BI** dashboards with **DirectQuery** connections, KPIs, and optimized SQL queries.
+- 🧠 **Advanced Analytics:** Applying exploratory data analysis, multivariate analysis, and **Machine Learning** techniques to uncover patterns and growth opportunities.
+- 🎓 **Background:** Technical foundation in **Software Development (ITM University)** used as a business enabler to translate operational needs into data-driven solutions.
+- 📬 **Reach out:** Open to roles and collaborations in **Business Analytics, Business Intelligence & Data Analytics** at **DainerAnalyst@gmail.com**.
 
 <br clear="right"/>
+
+<hr/>
+
+### 💼 Professional Experience
+
+<details open>
+  <summary><b>📊 Business Intelligence Analyst — Teleperformance</b> (Jun 2024 – Present · Medellín, Remote)</summary>
+  <br/>
+  <ul>
+    <li>Monitor and optimize operational KPIs (Quality, Productivity, First Contact Resolution) to drive continuous service improvement.</li>
+    <li>Design and deliver executive reports for Account Executives, Operations Directors, and Clients for data-driven decision-making.</li>
+    <li>Implement dynamic <b>Power BI</b> dashboards using <b>DirectQuery</b> for real-time operational visibility.</li>
+    <li>Automate key operational processes and alerting mechanisms while ensuring report accuracy, integrity, and timeliness.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>💻 Support & Data Analyst — KGV STORE</b> (Apr 2022 – Jun 2024 · Medellín, Remote)</summary>
+  <br/>
+  <ul>
+    <li>Extracted and structured social media datasets using <b>Python</b> libraries to build analytical databases supporting commercial offerings.</li>
+    <li>Developed financial <b>Power BI</b> dashboards providing clear visibility into company financial performance and market trends.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🎯 Senior Learning & Support Manager / Senior Experience Builder — emtelco</b> (Oct 2020 – Mar 2022 · Medellín)</summary>
+  <br/>
+  <ul>
+    <li><b>Senior Learning Manager (Nov 2021 – Mar 2022):</b> Designed and deployed training and learning strategies across operational stages aligned with corporate models.</li>
+    <li><b>Senior Experience Builder (Oct 2020 – Nov 2021):</b> Extracted and audited CRM user data to resolve customer requirements, optimize retention, and improve service experience.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>📈 Data Analyst — Echez Group</b> (Jan 2020 – Jul 2020 · Medellín)</summary>
+  <br/>
+  <ul>
+    <li>Built and maintained dynamic <b>Power BI (Desktop & Server)</b> reports, ETL transformations, and Excel data cleaning workflows.</li>
+    <li>Participated in an e-commerce pricing and offer analytics project for a global tech client, enabling data-driven supply and demand decisions.</li>
+  </ul>
+</details>
 
 <hr/>
 
@@ -54,15 +94,15 @@
         <img src="Dashboard_Teleperformance.PNG" alt="Dashboard Teleperformance" width="100%" style="border-radius: 8px;"/>
       </p>
       <p>
-        <b>Objective:</b> Centralized monitoring of operational efficiency, collection rates, and production targets.
+        <b>Objective:</b> Centralized real-time monitoring of operational efficiency, collection rates, and production targets.
       </p>
       <details>
         <summary><b>🔍 Ver arquitectura y métricas clave (Click aquí)</b></summary>
         <br/>
         <ul>
-          <li><b>Stack:</b> Power BI, DAX, Power Query (ETL), SQL.</li>
+          <li><b>Stack:</b> Power BI (DirectQuery), DAX, Power Query (ETL), SQL.</li>
           <li><b>KPIs:</b> Real-time production tracking, compliance percentage (92.0%), and monthly trend variance.</li>
-          <li><b>Impact:</b> Reduced manual reporting time by automating daily data refreshes.</li>
+          <li><b>Impact:</b> Automated daily operational reporting and alert workflows.</li>
         </ul>
       </details>
     </td>
@@ -72,14 +112,14 @@
         <img src="assets/dashboard_proyecto_2.png" alt="Dashboard Proyecto 2" width="100%" style="border-radius: 8px;"/>
       </p>
       <p>
-        <b>Objective:</b> [Breve descripción del problema de negocio que resuelve este tablero, ej. Sales & Margin Analysis].
+        <b>Objective:</b> [Breve descripción del problema de negocio que resuelve este tablero, ej. Financial & E-Commerce Offer Analysis].
       </p>
       <details>
         <summary><b>🔍 Ver arquitectura y métricas clave (Click aquí)</b></summary>
         <br/>
         <ul>
-          <li><b>Stack:</b> Power BI, Python (Data Cleaning), MySQL.</li>
-          <li><b>KPIs:</b> [Ej. Customer Churn, YoY Growth, SLA Compliance].</li>
+          <li><b>Stack:</b> Power BI, Python (Data Cleaning & Scraping), SQL.</li>
+          <li><b>KPIs:</b> [Ej. Revenue Margin, Market Offer Comparison, YoY Growth].</li>
           <li><b>Link:</b> <a href="#">Ver demo interactiva / Repositorio</a></li>
         </ul>
       </details>
@@ -95,18 +135,18 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <h3>⚡</h3>
-      <b>Process Automation</b>
-      <p>Reduced manual operational reporting times by automating daily ETL flows with Python & Selenium.</p>
+      <b>Real-Time BI & DirectQuery</b>
+      <p>Implemented live Power BI dashboards connected via DirectQuery for immediate operational decision-making.</p>
     </td>
     <td width="33%" align="center" valign="top">
-      <h3>🤖</h3>
-      <b>Production Bots</b>
-      <p>Developed & deployed live Telegram API notification bots (<a href="https://dduranmebot.com/">dduranmebot.com</a>) for real-time alerts.</p>
+      <h3>🔄</h3>
+      <b>ETL & Process Automation</b>
+      <p>Automated operational reporting and data extraction pipelines using Python, SQL, and Selenium.</p>
     </td>
     <td width="33%" align="center" valign="top">
-      <h3>📊</h3>
-      <b>Executive BI Solutions</b>
-      <p>Designed high-impact Power BI & SQL data models tracking multi-million dollar KPIs and SLA compliance.</p>
+      <h3>🎯</h3>
+      <b>Strategic Business Impact</b>
+      <p>Translated complex operational and e-commerce datasets into executive KPIs that optimize program costs.</p>
     </td>
   </tr>
 </table>
@@ -152,15 +192,12 @@
   <summary><b>📚 Completed Courses & Workshops (Click para ver el listado)</b></summary>
   <br/>
   <ul>
+    <li><b>Machine Learning, Multivariate & Exploratory Data Analysis</b> — <i>[Plataforma]</i></li>
     <li><b>ETL Pipelines & Web Scraping with Python and Selenium</b> — <i>[Plataforma]</i> (<a href="courses/">Ver apuntes/código</a>)</li>
-    <li><b>Advanced DAX & Data Modeling in Power BI</b> — <i>[Plataforma]</i></li>
-    <li><b>REST APIs & Bot Development with Flask & Telegram</b> — <i>[Plataforma]</i></li>
+    <li><b>Advanced DAX, DirectQuery & Data Modeling in Power BI</b> — <i>[Plataforma]</i></li>
     <li><b>Software Development Degree (In Progress)</b> — <i>ITM University, Medellín</i></li>
   </ul>
 </details>
-
-
-
 
 <hr/>
 
@@ -168,19 +205,18 @@
 <p><i>💡 Haz clic en cada herramienta o categoría para desplegar mi experiencia, librerías y procesos desarrollados:</i></p>
 
 <table>
-  <!-- FILA 1: DATA ANALYTICS & BI -->
   <tr>
     <td width="50%" valign="top">
       <details>
         <summary>
           <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-          <b> &nbsp;BI & Data Modeling</b>
+          <b> &nbsp;BI, DirectQuery & DAX</b>
         </summary>
         <br/>
         <ul>
-          <li><b>Modelado:</b> Esquemas estrella (Star Schema), relaciones y optimización de modelos tabulares.</li>
-          <li><b>DAX & Power Query:</b> Medidas calculadas complejas, inteligencia de tiempo y limpieza ETL automatizada (lenguaje M).</li>
-          <li><b>Despliegue:</b> Publicación en Power BI Service, actualización programada y diseño UX ejecutivo.</li>
+          <li><b>Conexiones:</b> DirectQuery en tiempo real, Import Mode y flujos de datos en Power BI Service.</li>
+          <li><b>Modelado & DAX:</b> Esquemas estrella, medidas complejas, inteligencia de tiempo y Power Query (M).</li>
+          <li><b>Visualización:</b> Tableros ejecutivos orientados a KPIs operativos, financieros y de e-commerce.</li>
         </ul>
       </details>
     </td>
@@ -188,18 +224,17 @@
       <details>
         <summary>
           <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-          <b> &nbsp;Advanced Reporting & VBA</b>
+          <b> &nbsp;Data Prep & Reporting</b>
         </summary>
         <br/>
         <ul>
-          <li><b>Procesos:</b> Automatización de reportes operativos con Power Query, Power Pivot y macros VBA.</li>
-          <li><b>Análisis:</b> Tablas dinámicas avanzadas, consolidación de bases masivas y control de KPIs.</li>
+          <li><b>Procesos:</b> Limpieza, estandarización y consolidación de bases operativas para alimentación de reportes.</li>
+          <li><b>Herramientas:</b> Power Query, Power Pivot, tablas dinámicas avanzadas y automatización con macros.</li>
         </ul>
       </details>
     </td>
   </tr>
 
-  <!-- FILA 2: BASES DE DATOS Y CONSULTAS -->
   <tr>
     <td width="50%" valign="top">
       <details>
@@ -209,83 +244,57 @@
         </summary>
         <br/>
         <ul>
-          <li><b>Consultas:</b> CTEs, Window Functions, Joins complejos, subconsultas y vistas optimizadas para BI.</li>
-          <li><b>Procesos:</b> Creación de Stored Procedures, limpieza de datos históricos y extracción directa hacia Power BI/Python.</li>
+          <li><b>Optimización:</b> Consultas SQL de alto rendimiento, CTEs, Window Functions, Joins y vistas analíticas.</li>
+          <li><b>ETL & Calidad:</b> Validación de integridad, procedimientos almacenados y extracción para analítica.</li>
         </ul>
       </details>
     </td>
     <td width="50%" valign="top">
       <details>
         <summary>
-          <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
           <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+          <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
         </summary>
         <br/>
         <ul>
-          <li><b>Librerías de Datos:</b> <code>pandas</code>, <code>numpy</code>, <code>openpyxl</code> para transformación y cruce masivo de archivos (CSV/Excel).</li>
-          <li><b>Conexiones BD:</b> <code>mysql-connector</code>, <code>pyodbc</code>, <code>SQLAlchemy</code> para pipelines ETL automatizados.</li>
+          <li><b>Analítica & ML:</b> <code>pandas</code>, <code>numpy</code>, <code>scikit-learn</code> para análisis exploratorio, multivariado y modelos predictivos.</li>
+          <li><b>Conexiones & ETL:</b> <code>pyodbc</code>, <code>mysql-connector</code>, <code>SQLAlchemy</code>, <code>openpyxl</code> para automatización de flujos.</li>
         </ul>
       </details>
     </td>
   </tr>
 
-  <!-- FILA 3: AUTOMATIZACIÓN, APIS Y CONEXIONES -->
   <tr>
     <td width="50%" valign="top">
       <details>
         <summary>
           <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
-          <b> &nbsp;Web Scraping & RPA</b>
+          <b> &nbsp;Data Extraction & RPA</b>
         </summary>
         <br/>
         <ul>
-          <li><b>Procesos:</b> Extracción automatizada de portales web, descarga programada de insumos y navegación headless.</li>
-          <li><b>Librerías:</b> <code>selenium</code>, <code>BeautifulSoup</code>, <code>webdriver-manager</code>, <code>schedule</code>.</li>
+          <li><b>Procesos:</b> Recopilación automatizada de datos web y redes sociales para construcción de bases de datos.</li>
+          <li><b>Librerías:</b> <code>selenium</code>, <code>BeautifulSoup</code>, <code>requests</code>, <code>schedule</code>.</li>
         </ul>
       </details>
     </td>
-    <td width="50%" valign="top">
-      <details>
-        <summary>
-          <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-          <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-        </summary>
-        <br/>
-        <ul>
-          <li><b>Integraciones:</b> Desarrollo de bots interactivos (<code>pyTelegramBotAPI</code> / <code>python-telegram-bot</code>) y consumo de APIs REST (<code>requests</code>).</li>
-          <li><b>Despliegue:</b> Webhooks con Flask alojados en <b>PythonAnywhere</b> para alertas y consultas en tiempo real.</li>
-        </ul>
-      </details>
-    </td>
-  </tr>
-
-  <!-- FILA 4: CRM, CONTROL DE VERSIONES Y DESARROLLO -->
-  <tr>
     <td width="50%" valign="top">
       <details>
         <summary>
           <img src="https://img.shields.io/badge/Siebel_CRM-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Siebel"/>
-          <b> &nbsp;Enterprise Data & CRM</b>
-        </summary>
-        <br/>
-        <ul>
-          <li><b>Operación:</b> Extracción, cruce y auditoría de registros operativos y gestión de requerimientos de clientes.</li>
-        </ul>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <details>
-        <summary>
           <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS"/>
-          <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
         </summary>
         <br/>
         <ul>
-          <li><b>Web & Lógica:</b> Desarrollo frontend con HTML5, CSS3, JavaScript y fundamentos algorítmicos en C++.</li>
-          <li><b>Control de versiones:</b> Gestión de repositorios, ramas y documentación técnica en Git/GitHub.</li>
+          <li><b>CRM & Operaciones:</b> Extracción, auditoría y gestión de datos de usuarios para mejora de retención y experiencia.</li>
+          <li><b>Control & Web:</b> Documentación técnica, control de versiones en Git/GitHub y bases en HTML, CSS y JS.</li>
         </ul>
       </details>
     </td>
   </tr>
 </table>
+
+<hr/>
+
+
+
