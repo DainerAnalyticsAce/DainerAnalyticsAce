@@ -84,45 +84,241 @@
 
 <hr/>
 
-### 📊 Featured Power BI & Analytics Projects
+### 📊 Featured Power BI & BI Architecture Portfolio (11 Projects)
+
+<p><i>🔒 <b>Nota de Privacidad y Arquitectura:</b> Por acuerdos de confidencialidad (NDA), las vistas previas de los tableros están difuminadas para proteger datos sensibles. Todos los modelos empresariales (Proyectos 2 al 11) operan bajo arquitectura híbrida (<b>DirectQuery SQL + Import Data</b>), <b>Procedimientos Almacenados</b> para cálculos internos, flujos <b>RPA</b> y optimización de consultas con tiempos de carga <b>&lt; 20,000 ms (&lt; 20s)</b>.</i></p>
 
 <table>
+  <!-- FILA 1: PROYECTOS 1 Y 2 -->
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">📈 Operational & KPI Executive Dashboard</h4>
+      <h4 align="center">1. 📈 Operational & KPI Executive Dashboard</h4>
       <p align="center">
-        <img src="Dashboard_Teleperformance.PNG" alt="Dashboard Teleperformance" width="100%" style="border-radius: 8px;"/>
+        <img src="Dashboard_Teleperformance.PNG" alt="Project 1" width="100%" style="border-radius: 8px;"/>
       </p>
       <p>
-        <b>Objective:</b> Centralized real-time monitoring of operational efficiency, collection rates, and production targets.
+        <b>Descripción:</b> Monitoreo centralizado en tiempo real de eficiencia operativa, tasas de recaudo y cumplimiento de metas de producción.
       </p>
       <details>
-        <summary><b>🔍 Ver arquitectura y métricas clave (Click aquí)</b></summary>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
         <br/>
         <ul>
-          <li><b>Stack:</b> Power BI (DirectQuery), DAX, Power Query (ETL), SQL.</li>
-          <li><b>KPIs:</b> Real-time production tracking, compliance percentage (92.0%), and monthly trend variance.</li>
-          <li><b>Impact:</b> Automated daily operational reporting and alert workflows.</li>
+          <li><b>Arquitectura:</b> Power BI (DirectQuery), SQL, DAX y Power Query (ETL).</li>
+          <li><b>Métricas Clave:</b> Seguimiento de producción en vivo, cumplimiento (92.0%) y variación mensual.</li>
+          <li><b>Valor:</b> Automatización de reportes diarios y alertas tempranas para dirección operativa.</li>
         </ul>
       </details>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">📉 [Nombre de tu Proyecto Power BI #2]</h4>
+      <h4 align="center">2. 👥 Workforce Productivity & Effectiveness Suite</h4>
       <p align="center">
-        <img src="assets/dashboard_proyecto_2.png" alt="Dashboard Proyecto 2" width="100%" style="border-radius: 8px;"/>
+        <img src="Productividad.png" alt="Project 2" width="100%" style="border-radius: 8px;"/>
       </p>
       <p>
-        <b>Objective:</b> [Breve descripción del problema de negocio que resuelve este tablero, ej. Financial & E-Commerce Offer Analysis].
+        <b>Descripción:</b> Tablero de seguimiento de desempeño individual y grupal de colaboradores con cortes diarios, mensuales y anuales para auditoría del cliente.
       </p>
       <details>
-        <summary><b>🔍 Ver arquitectura y métricas clave (Click aquí)</b></summary>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
         <br/>
         <ul>
-          <li><b>Stack:</b> Power BI, Python (Data Cleaning & Scraping), SQL.</li>
-          <li><b>KPIs:</b> [Ej. Revenue Margin, Market Offer Comparison, YoY Growth].</li>
-          <li><b>Link:</b> <a href="#">Ver demo interactiva / Repositorio</a></li>
+          <li><b>Conexión & ETL:</b> DirectQuery SQL + Stored Procedures para pre-cálculo de KPIs + RPA & gestor de rutas de archivos (Import Data).</li>
+          <li><b>Optimización:</b> Modelado estrella y medidas DAX optimizadas con renderizado <b>&lt; 20s</b>.</li>
+          <li><b>Valor:</b> Visibilidad transparente de efectividad y productividad por agente para la toma de decisiones del cliente.</li>
         </ul>
       </details>
+    </td>
+  </tr>
+
+  <!-- FILA 2: PROYECTOS 3 Y 4 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">3. 🚐 Logistics, Billing & Procedure Control</h4>
+      <p align="center">
+        <img src="Transporte.png" alt="Project 3" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Control operativo de volumen de códigos, casos gestionados y auditoría de pagos y procedimientos asociados a servicios de movilidad.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> DirectQuery SQL, Procedimientos Almacenados para conciliación financiera y carga automatizada vía RPA.</li>
+          <li><b>Rendimiento:</b> Diseño UX limpio y consultas optimizadas por debajo de <b>20,000 ms</b>.</li>
+          <li><b>Valor:</b> Prevención de desviaciones en facturación y trazabilidad completa de códigos de servicio.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">4. 📋 Active Request & Lifecycle Tracker</h4>
+      <p align="center">
+        <img src="GestionSolicitudes.png" alt="Project 4" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Monitor de gestiones activas del cliente, permitiendo rastrear el ciclo de vida de cada solicitud desde su radicación hasta el cierre.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> SQL DirectQuery en vivo combinado con archivos maestros administrados por rutas automatizadas (RPA).</li>
+          <li><b>Analítica:</b> Medidas DAX de envejecimiento de tickets (Aging) y cuellos de botella.</li>
+          <li><b>Valor:</b> Reducción de tiempos muertos y control en tiempo real del backlog operativo.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 3: PROYECTOS 5 Y 6 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">5. ⭐ VIP Corporate Accounts & Priority SLA</h4>
+      <p align="center">
+        <img src="Empresas%20Especiales.png" alt="Project 5" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Analítica especializada de códigos y procedimientos para cuentas corporativas VIP con reglas de atención prioritaria del área.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> Procedimientos Almacenados en SQL para segmentación VIP + DirectQuery + RPA de actualización.</li>
+          <li><b>Rendimiento:</b> Visualización ejecutiva de alta velocidad (<b>&lt; 20,000 ms</b>) con buenas prácticas de modelado.</li>
+          <li><b>Valor:</b> Garantía de cumplimiento de acuerdos de nivel de servicio (SLA) en clientes estratégicos.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">6. 🏥 Diagnostic Imaging & Active Case Monitor</h4>
+      <p align="center">
+        <img src="resonancia.png" alt="Project 6" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Seguimiento operativo de gestiones y casos activos de pacientes en estudios diagnósticos especializados que requieren trazabilidad inmediata.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> Arquitectura híbrida (DirectQuery SQL + Import Data por rutas controladas) y procesos RPA.</li>
+          <li><b>Analítica:</b> Semáforos dinámicos en DAX para detección de casos pendientes en curso.</li>
+          <li><b>Valor:</b> Agilización en la coordinación de citas y continuidad en la atención del paciente.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 4: PROYECTOS 7 Y 8 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">7. 🩺 Healthcare Line & Priority Opportunity Hub</h4>
+      <p align="center">
+        <img src="lineasalud.png" alt="Project 7" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Panel integral para el seguimiento de solicitudes prioritarias de pacientes, evaluando indicadores de oportunidad y efectividad de gestión.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> SQL DirectQuery + Stored Procedures de cálculo de tiempos de oportunidad + RPA.</li>
+          <li><b>Rendimiento:</b> Carga de visuales optimizada bajo estándares de BI en menos de <b>20 segundos</b>.</li>
+          <li><b>Valor:</b> Identificación temprana de alertas en tiempos de respuesta clínica y administrativa.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">8. 🤝 Patient Care & Priority Support Analytics</h4>
+      <p align="center">
+        <img src="Asistente.png" alt="Project 8" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Tablero de asistencia y seguimiento de requerimientos prioritarios de pacientes, midiendo tiempos de resolución y calidad de gestión.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> DirectQuery SQL + Import Data desde repositorio estructurado de rutas + automatización RPA.</li>
+          <li><b>Analítica:</b> Medidas DAX personalizadas para tasas de cierre oportuno y distribución de cargas.</li>
+          <li><b>Valor:</b> Mejora en la experiencia del usuario mediante el cierre oportuno de solicitudes críticas.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 5: PROYECTOS 9 Y 10 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">9. 🗂️ Back Office Operations & SLA Compliance</h4>
+      <p align="center">
+        <img src="Back%20Office.png" alt="Project 9" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Control de procesos administrativos de segundo nivel para solicitudes prioritarias de pacientes, enfocado en cumplimiento de tiempos de oportunidad.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> Procedimientos Almacenados SQL para reglas de negocio complejas + DirectQuery + RPA.</li>
+          <li><b>Rendimiento:</b> Diseño gráfico limpio y respuesta de consultas garantizada en <b>&lt; 20,000 ms</b>.</li>
+          <li><b>Valor:</b> Optimización de flujos internos y visibilidad de productividad por tipología de trámite.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">10. ♿ Therapy & Rehabilitation Opportunity Tracker</h4>
+      <p align="center">
+        <img src="Rehabilitaciones.png" alt="Project 10" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Monitoreo de solicitudes prioritarias para programas de rehabilitación de pacientes, controlando oportunidad de asignación y continuidad.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> SQL DirectQuery + Import Data (administrador de rutas) + sincronización vía RPA.</li>
+          <li><b>Analítica:</b> KPIs DAX de cumplimiento de oportunidad y trazabilidad de autorizaciones.</li>
+          <li><b>Valor:</b> Aseguramiento de la oportunidad en terapias y reducción de reprocesos administrativos.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 6: PROYECTO 11 -->
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">11. 📞 Patient Contactability & Outreach Monitor</h4>
+      <p align="center">
+        <img src="contactabilidad.png" alt="Project 11" width="100%" style="border-radius: 8px;"/>
+      </p>
+      <p>
+        <b>Descripción:</b> Analítica de contactabilidad efectiva para solicitudes prioritarias de pacientes, optimizando los canales y horarios de gestión oportuna.
+      </p>
+      <details>
+        <summary><b>🔍 Ver Arquitectura y Valor Técnico</b></summary>
+        <br/>
+        <ul>
+          <li><b>Conexión & ETL:</b> DirectQuery SQL + Stored Procedures de efectividad de contacto + RPA & gestor de archivos.</li>
+          <li><b>Rendimiento:</b> Arquitectura optimizada de bajo consumo y tiempo de respuesta <b>&lt; 20,000 ms</b>.</li>
+          <li><b>Valor:</b> Incremento en la tasa de contacto efectivo para agendamiento y cierre de casos prioritarios.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h4>⚙️ Estándar Técnico transversal (Proyectos 2–11)</h4>
+      <p align="left">
+        <ul>
+          <li><b>Conexión Híbrida:</b> DirectQuery SQL en vivo + Import Data con administrador dinámico de rutas.</li>
+          <li><b>Backend SQL:</b> Procedimientos almacenados para lógica de negocio y cálculos pesados fuera del reporte.</li>
+          <li><b>Automatización:</b> Flujos RPA para extracción, limpieza y disponibilidad continua de insumos.</li>
+          <li><b>Performance BI:</b> Modelado DAX eficiente con tiempos de carga inferiores a <b>20,000 ms</b>.</li>
+        </ul>
+      </p>
     </td>
   </tr>
 </table>
@@ -135,18 +331,18 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <h3>⚡</h3>
-      <b>Real-Time BI & DirectQuery</b>
-      <p>Implemented live Power BI dashboards connected via DirectQuery for immediate operational decision-making.</p>
+      <b>High-Performance BI (&lt;20s)</b>
+      <p>Engineered 10+ enterprise Power BI dashboards using DirectQuery & SQL Stored Procedures with load times under 20,000 ms.</p>
     </td>
     <td width="33%" align="center" valign="top">
       <h3>🔄</h3>
-      <b>ETL & Process Automation</b>
-      <p>Automated operational reporting and data extraction pipelines using Python, SQL, and Selenium.</p>
+      <b>RPA & ETL Automation</b>
+      <p>Automated operational reporting and file-path data ingestion pipelines using RPA, Python, and SQL.</p>
     </td>
     <td width="33%" align="center" valign="top">
       <h3>🎯</h3>
       <b>Strategic Business Impact</b>
-      <p>Translated complex operational and e-commerce datasets into executive KPIs that optimize program costs.</p>
+      <p>Translated complex healthcare, logistics, and corporate VIP operations into executive KPIs that optimize SLA compliance.</p>
     </td>
   </tr>
 </table>
@@ -193,8 +389,8 @@
   <br/>
   <ul>
     <li><b>Machine Learning, Multivariate & Exploratory Data Analysis</b> — <i>[Plataforma]</i></li>
-    <li><b>ETL Pipelines & Web Scraping with Python and Selenium</b> — <i>[Plataforma]</i> (<a href="courses/">Ver apuntes/código</a>)</li>
-    <li><b>Advanced DAX, DirectQuery & Data Modeling in Power BI</b> — <i>[Plataforma]</i></li>
+    <li><b>ETL Pipelines, RPA & Web Scraping with Python and Selenium</b> — <i>[Plataforma]</i> (<a href="courses/">Ver apuntes/código</a>)</li>
+    <li><b>Advanced DAX, DirectQuery & Stored Procedures Optimization</b> — <i>[Plataforma]</i></li>
     <li><b>Software Development Degree (In Progress)</b> — <i>ITM University, Medellín</i></li>
   </ul>
 </details>
@@ -214,9 +410,9 @@
         </summary>
         <br/>
         <ul>
-          <li><b>Conexiones:</b> DirectQuery en tiempo real, Import Mode y flujos de datos en Power BI Service.</li>
-          <li><b>Modelado & DAX:</b> Esquemas estrella, medidas complejas, inteligencia de tiempo y Power Query (M).</li>
-          <li><b>Visualización:</b> Tableros ejecutivos orientados a KPIs operativos, financieros y de e-commerce.</li>
+          <li><b>Conexiones:</b> DirectQuery en tiempo real, Import Data con administrador de rutas y flujos en Power BI Service.</li>
+          <li><b>Modelado & DAX:</b> Esquemas estrella, medidas complejas, inteligencia de tiempo y tiempos de carga <b>&lt; 20,000 ms</b>.</li>
+          <li><b>Visualización:</b> Tableros ejecutivos orientados a KPIs operativos, productividad, salud, logística y cuentas VIP.</li>
         </ul>
       </details>
     </td>
@@ -244,8 +440,8 @@
         </summary>
         <br/>
         <ul>
-          <li><b>Optimización:</b> Consultas SQL de alto rendimiento, CTEs, Window Functions, Joins y vistas analíticas.</li>
-          <li><b>ETL & Calidad:</b> Validación de integridad, procedimientos almacenados y extracción para analítica.</li>
+          <li><b>Backend Analítico:</b> Procedimientos almacenados (Stored Procedures) para cálculos internos pesados y reglas de negocio.</li>
+          <li><b>Optimización:</b> Consultas de alto rendimiento, CTEs, Window Functions, Joins y vistas analíticas para DirectQuery.</li>
         </ul>
       </details>
     </td>
@@ -269,11 +465,11 @@
       <details>
         <summary>
           <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
-          <b> &nbsp;Data Extraction & RPA</b>
+          <b> &nbsp;RPA & Data Extraction</b>
         </summary>
         <br/>
         <ul>
-          <li><b>Procesos:</b> Recopilación automatizada de datos web y redes sociales para construcción de bases de datos.</li>
+          <li><b>Procesos:</b> Automatización RPA de descarga, gestión de rutas de archivos y actualización continua de insumos.</li>
           <li><b>Librerías:</b> <code>selenium</code>, <code>BeautifulSoup</code>, <code>requests</code>, <code>schedule</code>.</li>
         </ul>
       </details>
@@ -295,6 +491,3 @@
 </table>
 
 <hr/>
-
-
-
