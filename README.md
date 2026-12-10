@@ -46,7 +46,6 @@
 
 ### 📊 Featured Power BI & Analytics Projects
 
-<!-- TABLA DE GALERÍA DE PROYECTOS (2 COLUMNAS) -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -70,7 +69,6 @@
     <td width="50%" valign="top">
       <h4 align="center">📉 [Nombre de tu Proyecto Power BI #2]</h4>
       <p align="center">
-        <!-- Reemplaza esta ruta con la captura de tu segundo informe -->
         <img src="assets/dashboard_proyecto_2.png" alt="Dashboard Proyecto 2" width="100%" style="border-radius: 8px;"/>
       </p>
       <p>
@@ -91,16 +89,203 @@
 
 <hr/>
 
-### 🛠️ Tech Stack & Tools
+### 🏆 Achievements & Key Milestones
 
-<div align="center">
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>⚡</h3>
+      <b>Process Automation</b>
+      <p>Reduced manual operational reporting times by automating daily ETL flows with Python & Selenium.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🤖</h3>
+      <b>Production Bots</b>
+      <p>Developed & deployed live Telegram API notification bots (<a href="https://dduranmebot.com/">dduranmebot.com</a>) for real-time alerts.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>📊</h3>
+      <b>Executive BI Solutions</b>
+      <p>Designed high-impact Power BI & SQL data models tracking multi-million dollar KPIs and SLA compliance.</p>
+    </td>
+  </tr>
+</table>
 
-**Data Analytics & BI**
+<hr/>
+
+### 🎓 Certifications & Continuous Learning
+
+<details open>
+  <summary><b>🏅 Official Certifications (Click para expandir/contraer)</b></summary>
+  <br/>
+  <table>
+    <tr>
+      <th align="left">Certification</th>
+      <th align="left">Issuer</th>
+      <th align="center">Year</th>
+      <th align="center">Credential</th>
+    </tr>
+    <tr>
+      <td><b>Data Analysis & Power BI Specialization</b></td>
+      <td>Microsoft / Coursera / Platzi</td>
+      <td align="center">2025</td>
+      <td align="center"><a href="certificates/cert_power_bi.pdf">📄 Ver Certificado</a></td>
+    </tr>
+    <tr>
+      <td><b>SQL & Relational Database Modeling</b></td>
+      <td>[Entidad emisora]</td>
+      <td align="center">2024</td>
+      <td align="center"><a href="certificates/cert_sql_python.png">📄 Ver Certificado</a></td>
+    </tr>
+    <tr>
+      <td><b>Python for Data Science & Automation</b></td>
+      <td>[Entidad emisora]</td>
+      <td align="center">2024</td>
+      <td align="center"><a href="certificates/">📁 Ver Carpeta</a></td>
+    </tr>
+  </table>
+</details>
+
 <br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+
+<details>
+  <summary><b>📚 Completed Courses & Workshops (Click para ver el listado)</b></summary>
+  <br/>
+  <ul>
+    <li><b>ETL Pipelines & Web Scraping with Python and Selenium</b> — <i>[Plataforma]</i> (<a href="courses/">Ver apuntes/código</a>)</li>
+    <li><b>Advanced DAX & Data Modeling in Power BI</b> — <i>[Plataforma]</i></li>
+    <li><b>REST APIs & Bot Development with Flask & Telegram</b> — <i>[Plataforma]</i></li>
+    <li><b>Software Development Degree (In Progress)</b> — <i>ITM University, Medellín</i></li>
+  </ul>
+</details>
 
 
+
+
+<hr/>
+
+### 🛠️ Tech Stack, Libraries & Data Processes
+<p><i>💡 Haz clic en cada herramienta o categoría para desplegar mi experiencia, librerías y procesos desarrollados:</i></p>
+
+<table>
+  <!-- FILA 1: DATA ANALYTICS & BI -->
+  <tr>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+          <b> &nbsp;BI & Data Modeling</b>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Modelado:</b> Esquemas estrella (Star Schema), relaciones y optimización de modelos tabulares.</li>
+          <li><b>DAX & Power Query:</b> Medidas calculadas complejas, inteligencia de tiempo y limpieza ETL automatizada (lenguaje M).</li>
+          <li><b>Despliegue:</b> Publicación en Power BI Service, actualización programada y diseño UX ejecutivo.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
+          <b> &nbsp;Advanced Reporting & VBA</b>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Procesos:</b> Automatización de reportes operativos con Power Query, Power Pivot y macros VBA.</li>
+          <li><b>Análisis:</b> Tablas dinámicas avanzadas, consolidación de bases masivas y control de KPIs.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 2: BASES DE DATOS Y CONSULTAS -->
+  <tr>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+          <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Consultas:</b> CTEs, Window Functions, Joins complejos, subconsultas y vistas optimizadas para BI.</li>
+          <li><b>Procesos:</b> Creación de Stored Procedures, limpieza de datos históricos y extracción directa hacia Power BI/Python.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Librerías de Datos:</b> <code>pandas</code>, <code>numpy</code>, <code>openpyxl</code> para transformación y cruce masivo de archivos (CSV/Excel).</li>
+          <li><b>Conexiones BD:</b> <code>mysql-connector</code>, <code>pyodbc</code>, <code>SQLAlchemy</code> para pipelines ETL automatizados.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 3: AUTOMATIZACIÓN, APIS Y CONEXIONES -->
+  <tr>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+          <b> &nbsp;Web Scraping & RPA</b>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Procesos:</b> Extracción automatizada de portales web, descarga programada de insumos y navegación headless.</li>
+          <li><b>Librerías:</b> <code>selenium</code>, <code>BeautifulSoup</code>, <code>webdriver-manager</code>, <code>schedule</code>.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+          <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Integraciones:</b> Desarrollo de bots interactivos (<code>pyTelegramBotAPI</code> / <code>python-telegram-bot</code>) y consumo de APIs REST (<code>requests</code>).</li>
+          <li><b>Despliegue:</b> Webhooks con Flask alojados en <b>PythonAnywhere</b> para alertas y consultas en tiempo real.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+
+  <!-- FILA 4: CRM, CONTROL DE VERSIONES Y DESARROLLO -->
+  <tr>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/Siebel_CRM-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Siebel"/>
+          <b> &nbsp;Enterprise Data & CRM</b>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Operación:</b> Extracción, cruce y auditoría de registros operativos y gestión de requerimientos de clientes.</li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <details>
+        <summary>
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS"/>
+          <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
+        </summary>
+        <br/>
+        <ul>
+          <li><b>Web & Lógica:</b> Desarrollo frontend con HTML5, CSS3, JavaScript y fundamentos algorítmicos en C++.</li>
+          <li><b>Control de versiones:</b> Gestión de repositorios, ramas y documentación técnica en Git/GitHub.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
